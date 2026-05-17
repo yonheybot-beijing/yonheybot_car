@@ -1,0 +1,3 @@
+[console_scripts]
+cmd_vel_adapter = cmd_vel_adapter.cmd_vel_adapter:main
+

@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/astra_camera_msgs/ament_cmake_environment_hooks/local_setup.bash

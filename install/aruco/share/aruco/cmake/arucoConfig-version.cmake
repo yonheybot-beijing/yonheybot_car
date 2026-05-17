@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/aruco/ament_cmake_core/arucoConfig-version.cmake

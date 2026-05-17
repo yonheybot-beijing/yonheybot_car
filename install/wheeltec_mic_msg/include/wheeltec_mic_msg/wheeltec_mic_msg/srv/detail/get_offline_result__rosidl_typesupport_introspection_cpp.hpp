@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/wheeltec_mic_msg/rosidl_typesupport_introspection_cpp/wheeltec_mic_msg/srv/detail/get_offline_result__rosidl_typesupport_introspection_cpp.hpp

@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/bodyreader_msg/ament_cmake_core/bodyreader_msgConfig.cmake

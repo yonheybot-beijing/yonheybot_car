@@ -1,0 +1,43 @@
+running develop
+Removing /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel.egg-link (link to .)
+running egg_info
+writing ../../build/largemodel/largemodel.egg-info/PKG-INFO
+writing dependency_links to ../../build/largemodel/largemodel.egg-info/dependency_links.txt
+writing entry points to ../../build/largemodel/largemodel.egg-info/entry_points.txt
+writing requirements to ../../build/largemodel/largemodel.egg-info/requires.txt
+writing top-level names to ../../build/largemodel/largemodel.egg-info/top_level.txt
+reading manifest file '../../build/largemodel/largemodel.egg-info/SOURCES.txt'
+writing manifest file '../../build/largemodel/largemodel.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/wheeltec/wheeltec_ros2/build/largemodel/build
+creating /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib
+creating /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel
+copying largemodel/model_service.py -> /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel
+copying largemodel/action_service.py -> /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel
+copying largemodel/__init__.py -> /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel
+running install
+running install_lib
+creating /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel
+copying /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel/model_service.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel
+copying /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel/action_service.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel
+copying /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel/__init__.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel
+byte-compiling /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel/model_service.py to model_service.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel/action_service.py to action_service.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/largemodel -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/ament_index/resource_index/packages
+copying package.xml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel
+copying launch/largemodel_control.launch.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/launch
+copying config/map_mapping copy.yaml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/config
+copying config/map_mapping.yaml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/config
+copying config/param.yaml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/config
+copying config/model_config.yaml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/config
+copying resources_file/image.png -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/resources_file
+copying resources_file/qwen3-vl-2d.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/resources_file
+running install_egg_info
+Copying ../../build/largemodel/largemodel.egg-info to /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel-0.0.0-py3.10.egg-info
+running install_scripts
+Installing action_service script to /home/wheeltec/wheeltec_ros2/install/largemodel/lib/largemodel
+Installing model_service script to /home/wheeltec/wheeltec_ros2/install/largemodel/lib/largemodel
+writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/largemodel/install.log'

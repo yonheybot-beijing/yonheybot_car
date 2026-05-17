@@ -1,0 +1,70 @@
+[0.144s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/tts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/largemodel:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/home/wheeltec/autoware/install/autoware_wheeltec_interface:/home/wheeltec/autoware/install/autoware_multi_point:/home/wheeltec/autoware/install/ad_api_visualizers:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/tts_make_ros2 -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/tts
+[0.307s] -- Found ament_cmake: 1.3.7 (/home/wheeltec/autoware/install/ament_cmake/share/ament_cmake/cmake)
+[1.152s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.171s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[1.253s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.258s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.270s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.388s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.518s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.699s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.802s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.563s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.661s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.147s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.153s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.154s] -- Configured cppcheck include dirs: /home/wheeltec/wheeltec_ros2/src/tts_make_ros2/include
+[3.154s] -- Configured cppcheck exclude dirs and/or files: 
+[3.156s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.157s] -- Configured cpplint exclude dirs and/or files: 
+[3.157s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.159s] -- Added test 'lint_cmake' to check CMake code style
+[3.160s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.163s] -- Added test 'uncrustify' to check C / C++ code style
+[3.164s] -- Configured uncrustify additional arguments: 
+[3.165s] -- Added test 'xmllint' to check XML markup files
+[3.167s] -- Configuring done
+[3.193s] -- Generating done
+[3.201s] -- Build files have been written to: /home/wheeltec/wheeltec_ros2/build/tts
+[3.231s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/tts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/largemodel:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/home/wheeltec/autoware/install/autoware_wheeltec_interface:/home/wheeltec/autoware/install/autoware_multi_point:/home/wheeltec/autoware/install/ad_api_visualizers:/opt/ros/humble /usr/bin/cmake /home/wheeltec/wheeltec_ros2/src/tts_make_ros2 -DCMAKE_INSTALL_PREFIX=/home/wheeltec/wheeltec_ros2/install/tts
+[3.233s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/tts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/largemodel:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/home/wheeltec/autoware/install/autoware_wheeltec_interface:/home/wheeltec/autoware/install/autoware_multi_point:/home/wheeltec/autoware/install/ad_api_visualizers:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/tts -- -j6 -l6
+[3.722s] [35m[1mConsolidate compiler generated dependencies of target tts_node[0m
+[3.861s] [100%] Built target tts_node
+[3.964s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/tts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/largemodel:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/home/wheeltec/autoware/install/autoware_wheeltec_interface:/home/wheeltec/autoware/install/autoware_multi_point:/home/wheeltec/autoware/install/ad_api_visualizers:/opt/ros/humble /usr/bin/cmake --build /home/wheeltec/wheeltec_ros2/build/tts -- -j6 -l6
+[3.971s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/tts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/largemodel:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/home/wheeltec/autoware/install/autoware_wheeltec_interface:/home/wheeltec/autoware/install/autoware_multi_point:/home/wheeltec/autoware/install/ad_api_visualizers:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/tts
+[4.897s] -- Install configuration: ""
+[4.897s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/launch
+[4.897s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/launch/tts_make.launch.py
+[4.897s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config
+[4.897s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin
+[4.897s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc
+[4.897s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/msc.cfg
+[4.898s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res
+[4.898s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/xtts
+[4.898s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/xtts/common_en.jet
+[4.898s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/xtts/xiaofeng.jet
+[4.898s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/xtts/xiaoyan.jet
+[4.898s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/xtts/common.jet
+[4.898s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/tts
+[4.898s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/tts/xiaofeng.jet
+[4.899s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/tts/xiaoyan.jet
+[4.899s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/bin/msc/res/tts/common.jet
+[4.899s] -- Up-to-date: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/config/tts_params.yaml
+[4.899s] -- Execute custom install script
+[4.899s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/lib/tts/tts_node
+[4.899s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/ament_index/resource_index/package_run_dependencies/tts
+[4.899s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/ament_index/resource_index/parent_prefix_path/tts
+[4.899s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/environment/ament_prefix_path.sh
+[4.899s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/environment/ament_prefix_path.dsv
+[4.900s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/environment/path.sh
+[4.900s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/environment/path.dsv
+[4.900s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/local_setup.bash
+[4.907s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/local_setup.sh
+[4.908s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/local_setup.zsh
+[4.908s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/local_setup.dsv
+[4.908s] -- Symlinking: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/package.dsv
+[4.908s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/ament_index/resource_index/packages/tts
+[4.908s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/cmake/ttsConfig.cmake
+[4.908s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/cmake/ttsConfig-version.cmake
+[4.908s] -- Up-to-date symlink: /home/wheeltec/wheeltec_ros2/install/tts/share/tts/package.xml
+[4.918s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/tts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/wheeltec/wheeltec_ros2/install/simple_follower_ros2:/home/wheeltec/wheeltec_ros2/install/wheeltec_robot_keyboard:/home/wheeltec/wheeltec_ros2/install/wheeltec_dual_rtk_driver:/home/wheeltec/wheeltec_ros2/install/ultralytics_ros2:/home/wheeltec/wheeltec_ros2/install/tf2_tools:/home/wheeltec/wheeltec_ros2/install/ollama_ros_chat:/home/wheeltec/wheeltec_ros2/install/nmea_navsat_driver:/home/wheeltec/wheeltec_ros2/install/nav2_waypoint_cycle:/home/wheeltec/wheeltec_ros2/install/nav2_simple_commander:/home/wheeltec/wheeltec_ros2/install/largemodel:/home/wheeltec/wheeltec_ros2/install/auto_recharge_ros2:/home/wheeltec/autoware/install/autoware_wheeltec_interface:/home/wheeltec/autoware/install/autoware_multi_point:/home/wheeltec/autoware/install/ad_api_visualizers:/opt/ros/humble /usr/bin/cmake --install /home/wheeltec/wheeltec_ros2/build/tts

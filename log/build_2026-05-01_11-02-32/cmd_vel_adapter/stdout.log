@@ -1,0 +1,34 @@
+running egg_info
+creating ../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info
+writing ../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info/PKG-INFO
+writing dependency_links to ../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info/dependency_links.txt
+writing entry points to ../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info/entry_points.txt
+writing requirements to ../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info/requires.txt
+writing top-level names to ../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info/top_level.txt
+writing manifest file '../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info/SOURCES.txt'
+reading manifest file '../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info/SOURCES.txt'
+writing manifest file '../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/wheeltec/wheeltec_ros2/build/cmd_vel_adapter/build
+creating /home/wheeltec/wheeltec_ros2/build/cmd_vel_adapter/build/lib
+creating /home/wheeltec/wheeltec_ros2/build/cmd_vel_adapter/build/lib/cmd_vel_adapter
+copying cmd_vel_adapter/__init__.py -> /home/wheeltec/wheeltec_ros2/build/cmd_vel_adapter/build/lib/cmd_vel_adapter
+copying cmd_vel_adapter/cmd_vel_adapter.py -> /home/wheeltec/wheeltec_ros2/build/cmd_vel_adapter/build/lib/cmd_vel_adapter
+running install
+running install_lib
+creating /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/lib/python3.10/site-packages/cmd_vel_adapter
+copying /home/wheeltec/wheeltec_ros2/build/cmd_vel_adapter/build/lib/cmd_vel_adapter/__init__.py -> /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/lib/python3.10/site-packages/cmd_vel_adapter
+copying /home/wheeltec/wheeltec_ros2/build/cmd_vel_adapter/build/lib/cmd_vel_adapter/cmd_vel_adapter.py -> /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/lib/python3.10/site-packages/cmd_vel_adapter
+byte-compiling /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/lib/python3.10/site-packages/cmd_vel_adapter/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/lib/python3.10/site-packages/cmd_vel_adapter/cmd_vel_adapter.py to cmd_vel_adapter.cpython-310.pyc
+running install_data
+creating /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/share/ament_index
+creating /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/share/ament_index/resource_index
+creating /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/share/ament_index/resource_index/packages
+copying resource/cmd_vel_adapter -> /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/share/ament_index/resource_index/packages
+copying package.xml -> /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/share/cmd_vel_adapter
+running install_egg_info
+Copying ../../build/cmd_vel_adapter/cmd_vel_adapter.egg-info to /home/wheeltec/wheeltec_ros2/install/cmd_vel_adapter/lib/python3.10/site-packages/cmd_vel_adapter-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/cmd_vel_adapter/install.log'

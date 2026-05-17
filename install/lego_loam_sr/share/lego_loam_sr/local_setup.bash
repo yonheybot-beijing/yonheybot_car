@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/lego_loam_sr/ament_cmake_environment_hooks/local_setup.bash

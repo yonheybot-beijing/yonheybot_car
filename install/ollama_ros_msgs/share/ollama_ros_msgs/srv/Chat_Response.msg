@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/ollama_ros_msgs/rosidl_cmake/srv/Chat_Response.msg

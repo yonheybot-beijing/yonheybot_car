@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/dwb_msgs/rosidl_cmake/srv/GenerateTrajectory_Response.msg

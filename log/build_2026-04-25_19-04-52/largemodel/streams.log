@@ -1,0 +1,47 @@
+[3.211s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/largemodel': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/largemodel/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/wheeltec/wheeltec_ros2/build/largemodel/build
+[5.184s] running develop
+[5.215s] Removing /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel.egg-link (link to .)
+[5.321s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/largemodel' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/largemodel/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/wheeltec/wheeltec_ros2/build/largemodel/build
+[5.323s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/largemodel': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/largemodel/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/largemodel build --build-base /home/wheeltec/wheeltec_ros2/build/largemodel/build install --record /home/wheeltec/wheeltec_ros2/build/largemodel/install.log --single-version-externally-managed install_data --force
+[6.291s] running egg_info
+[6.294s] writing ../../build/largemodel/largemodel.egg-info/PKG-INFO
+[6.295s] writing dependency_links to ../../build/largemodel/largemodel.egg-info/dependency_links.txt
+[6.296s] writing entry points to ../../build/largemodel/largemodel.egg-info/entry_points.txt
+[6.297s] writing requirements to ../../build/largemodel/largemodel.egg-info/requires.txt
+[6.297s] writing top-level names to ../../build/largemodel/largemodel.egg-info/top_level.txt
+[6.311s] reading manifest file '../../build/largemodel/largemodel.egg-info/SOURCES.txt'
+[6.314s] writing manifest file '../../build/largemodel/largemodel.egg-info/SOURCES.txt'
+[6.315s] running build
+[6.315s] running build_py
+[6.316s] creating /home/wheeltec/wheeltec_ros2/build/largemodel/build
+[6.316s] creating /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib
+[6.317s] creating /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel
+[6.317s] copying largemodel/model_service.py -> /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel
+[6.319s] copying largemodel/action_service.py -> /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel
+[6.320s] copying largemodel/__init__.py -> /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel
+[6.320s] running install
+[6.322s] running install_lib
+[6.324s] creating /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel
+[6.325s] copying /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel/model_service.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel
+[6.325s] copying /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel/action_service.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel
+[6.326s] copying /home/wheeltec/wheeltec_ros2/build/largemodel/build/lib/largemodel/__init__.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel
+[6.330s] byte-compiling /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel/model_service.py to model_service.cpython-310.pyc
+[6.336s] byte-compiling /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel/action_service.py to action_service.cpython-310.pyc
+[6.346s] byte-compiling /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel/__init__.py to __init__.cpython-310.pyc
+[6.347s] running install_data
+[6.347s] copying resource/largemodel -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/ament_index/resource_index/packages
+[6.350s] copying package.xml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel
+[6.352s] copying launch/largemodel_control.launch.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/launch
+[6.355s] copying config/map_mapping copy.yaml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/config
+[6.356s] copying config/map_mapping.yaml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/config
+[6.357s] copying config/param.yaml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/config
+[6.358s] copying config/model_config.yaml -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/config
+[6.360s] copying resources_file/image.png -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/resources_file
+[6.365s] copying resources_file/qwen3-vl-2d.py -> /home/wheeltec/wheeltec_ros2/install/largemodel/share/largemodel/resources_file
+[6.365s] running install_egg_info
+[6.372s] Copying ../../build/largemodel/largemodel.egg-info to /home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages/largemodel-0.0.0-py3.10.egg-info
+[6.375s] running install_scripts
+[6.450s] Installing action_service script to /home/wheeltec/wheeltec_ros2/install/largemodel/lib/largemodel
+[6.451s] Installing model_service script to /home/wheeltec/wheeltec_ros2/install/largemodel/lib/largemodel
+[6.453s] writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/largemodel/install.log'
+[6.581s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/largemodel' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/largemodel/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/largemodel/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/largemodel build --build-base /home/wheeltec/wheeltec_ros2/build/largemodel/build install --record /home/wheeltec/wheeltec_ros2/build/largemodel/install.log --single-version-externally-managed install_data --force

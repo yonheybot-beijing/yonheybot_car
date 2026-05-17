@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/aruco_msgs/rosidl_generator_c/aruco_msgs/msg/marker.h

@@ -1,0 +1,258 @@
+[2.700s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/rosboard': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/rosboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rosboard build --build-base /home/wheeltec/wheeltec_ros2/build/rosboard/build install --record /home/wheeltec/wheeltec_ros2/build/rosboard/install.log --single-version-externally-managed install_data
+[3.616s] running egg_info
+[3.617s] creating ../../build/rosboard/rosboard.egg-info
+[3.618s] writing ../../build/rosboard/rosboard.egg-info/PKG-INFO
+[3.618s] writing dependency_links to ../../build/rosboard/rosboard.egg-info/dependency_links.txt
+[3.618s] writing entry points to ../../build/rosboard/rosboard.egg-info/entry_points.txt
+[3.619s] writing requirements to ../../build/rosboard/rosboard.egg-info/requires.txt
+[3.619s] writing top-level names to ../../build/rosboard/rosboard.egg-info/top_level.txt
+[3.630s] writing manifest file '../../build/rosboard/rosboard.egg-info/SOURCES.txt'
+[3.638s] reading manifest file '../../build/rosboard/rosboard.egg-info/SOURCES.txt'
+[3.639s] adding license file 'LICENSE'
+[3.641s] writing manifest file '../../build/rosboard/rosboard.egg-info/SOURCES.txt'
+[3.641s] running build
+[3.641s] running build_py
+[3.641s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build
+[3.643s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib
+[3.643s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard
+[3.644s] copying rosboard/serialization.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard
+[3.644s] copying rosboard/message_serialization.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard
+[3.644s] copying rosboard/handlers.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard
+[3.644s] copying rosboard/__init__.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard
+[3.645s] copying rosboard/cv_bridge.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard
+[3.645s] copying rosboard/compression.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard
+[3.645s] copying rosboard/rosboard.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard
+[3.645s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers
+[3.646s] copying rosboard/subscribers/dmesg_subscriber.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers
+[3.646s] copying rosboard/subscribers/system_stats_subscriber.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers
+[3.646s] copying rosboard/subscribers/__init__.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers
+[3.646s] copying rosboard/subscribers/processes_subscriber.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers
+[3.646s] copying rosboard/subscribers/dummy_subscriber.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers
+[3.647s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/rospy2
+[3.647s] copying rosboard/rospy2/__init__.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/rospy2
+[3.647s] copying rosboard/rospy2/constants.py -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/rospy2
+[3.650s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html
+[3.650s] copying rosboard/html/index.html -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html
+[3.650s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.651s] copying rosboard/html/fonts/titillium-web-v10-latin-700.ttf -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.651s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-700.ttf -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.651s] copying rosboard/html/fonts/titillium-web-v10-latin-300.svg -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.652s] copying rosboard/html/fonts/MaterialIcons-Regular.woff2 -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.652s] copying rosboard/html/fonts/MaterialIcons-Regular.svg -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.653s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-300.ttf -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.653s] copying rosboard/html/fonts/MaterialIcons-Regular.eot -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.654s] copying rosboard/html/fonts/MaterialIcons-Regular.ijmap -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.654s] copying rosboard/html/fonts/titillium-web-v10-latin-700.eot -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.654s] copying rosboard/html/fonts/titillium-web-v10-latin-300.eot -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.655s] copying rosboard/html/fonts/titillium-web-v10-latin-700.svg -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.655s] copying rosboard/html/fonts/titillium-web-v10-latin-300.woff2 -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.655s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-300.woff2 -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.656s] copying rosboard/html/fonts/titillium-web-v10-latin-700.woff -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.656s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-700.woff2 -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.656s] copying rosboard/html/fonts/MaterialIcons-Regular.ttf -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.657s] copying rosboard/html/fonts/titillium-web-v10-latin-300.ttf -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.657s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-700.svg -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.657s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-700.eot -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.658s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-300.eot -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.658s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-700.woff -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.658s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-300.svg -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.659s] copying rosboard/html/fonts/jetbrains-mono-v6-latin-300.woff -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.659s] copying rosboard/html/fonts/titillium-web-v10-latin-300.woff -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.659s] copying rosboard/html/fonts/titillium-web-v10-latin-700.woff2 -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.660s] copying rosboard/html/fonts/MaterialIcons-Regular.woff -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts
+[3.660s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.661s] copying rosboard/html/css/index.css -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.661s] copying rosboard/html/css/material-icons.css -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.661s] copying rosboard/html/css/material.blue_grey-indigo.min.css -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.662s] copying rosboard/html/css/material.light_green-lime.min.css -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.662s] copying rosboard/html/css/material.indigo-blue.min.css -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.662s] copying rosboard/html/css/leaflet.css -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.663s] copying rosboard/html/css/uPlot.min.css -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.663s] copying rosboard/html/css/leaflet.easy-button.css -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css
+[3.663s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images
+[3.664s] copying rosboard/html/css/images/layers-2x.png -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images
+[3.664s] copying rosboard/html/css/images/marker-icon.png -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images
+[3.664s] copying rosboard/html/css/images/marker-icon-2x.png -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images
+[3.665s] copying rosboard/html/css/images/marker-shadow.png -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images
+[3.665s] copying rosboard/html/css/images/layers.png -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images
+[3.665s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.665s] copying rosboard/html/js/material.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.666s] copying rosboard/html/js/json5.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.666s] copying rosboard/html/js/leaflet.js.map -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.666s] copying rosboard/html/js/leaflet.easy-button.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.666s] copying rosboard/html/js/eventemitter2.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.667s] copying rosboard/html/js/leaflet-src.js.map -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.669s] copying rosboard/html/js/leaflet-src.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.670s] copying rosboard/html/js/leaflet.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.670s] copying rosboard/html/js/masonry.pkgd.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.671s] copying rosboard/html/js/rosbag.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.671s] copying rosboard/html/js/index.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.671s] copying rosboard/html/js/uPlot.iife.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.672s] copying rosboard/html/js/jquery.transit.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.672s] copying rosboard/html/js/draggabilly.pkgd.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.672s] copying rosboard/html/js/litegl.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.673s] copying rosboard/html/js/material.min.js.map -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.673s] copying rosboard/html/js/gl-matrix.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.674s] copying rosboard/html/js/import-helper.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.674s] copying rosboard/html/js/leaflet-src.esm.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.675s] copying rosboard/html/js/leaflet-src.esm.js.map -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.677s] copying rosboard/html/js/jquery-3.1.0.min.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js
+[3.677s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.677s] copying rosboard/html/js/viewers/ProcessListViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.678s] copying rosboard/html/js/viewers/PolygonViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.678s] copying rosboard/html/js/viewers/GeometryViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.678s] copying rosboard/html/js/viewers/PointCloud2Viewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.679s] copying rosboard/html/js/viewers/MapViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.679s] copying rosboard/html/js/viewers/GenericViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.679s] copying rosboard/html/js/viewers/TimeSeriesPlotViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.679s] copying rosboard/html/js/viewers/JointStateViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.680s] copying rosboard/html/js/viewers/LaserScanViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.680s] copying rosboard/html/js/viewers/DiagnosticViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.680s] copying rosboard/html/js/viewers/LogViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.681s] copying rosboard/html/js/viewers/ImageViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.681s] copying rosboard/html/js/viewers/ImuViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers
+[3.681s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/meta
+[3.681s] copying rosboard/html/js/viewers/meta/Viewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/meta
+[3.682s] copying rosboard/html/js/viewers/meta/Space2DViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/meta
+[3.682s] copying rosboard/html/js/viewers/meta/Space3DViewer.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/meta
+[3.682s] creating /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports
+[3.683s] copying rosboard/html/js/transports/Rosbag2Transport.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports
+[3.683s] copying rosboard/html/js/transports/RosBridgeTransport.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports
+[3.683s] copying rosboard/html/js/transports/WebSocketV1Transport.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports
+[3.683s] copying rosboard/html/js/transports/DeviceSensorTransport.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports
+[3.684s] copying rosboard/html/js/transports/RosbagTransport.js -> /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports
+[3.684s] running install
+[3.685s] running install_lib
+[3.687s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard
+[3.687s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers
+[3.688s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers/dmesg_subscriber.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers
+[3.688s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers/system_stats_subscriber.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers
+[3.688s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers/__init__.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers
+[3.689s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers/processes_subscriber.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers
+[3.689s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/subscribers/dummy_subscriber.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers
+[3.689s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/serialization.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard
+[3.689s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/message_serialization.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard
+[3.690s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/rospy2
+[3.690s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/rospy2/__init__.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/rospy2
+[3.690s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/rospy2/constants.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/rospy2
+[3.691s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/handlers.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard
+[3.691s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/__init__.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard
+[3.691s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/cv_bridge.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard
+[3.692s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/compression.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard
+[3.692s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/rosboard.py -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard
+[3.692s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html
+[3.692s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/index.html -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html
+[3.693s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.693s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/material.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.693s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/json5.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.693s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/leaflet.js.map -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.694s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/leaflet.easy-button.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.694s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/eventemitter2.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.694s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/leaflet-src.js.map -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.695s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/leaflet-src.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.696s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/leaflet.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.696s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/masonry.pkgd.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.697s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.697s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/ProcessListViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.697s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/PolygonViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.698s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/GeometryViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.698s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/PointCloud2Viewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.698s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/MapViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.699s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/GenericViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.699s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/TimeSeriesPlotViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.699s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/JointStateViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.699s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/LaserScanViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.700s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/DiagnosticViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.700s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers/meta
+[3.700s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/meta/Viewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers/meta
+[3.701s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/meta/Space2DViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers/meta
+[3.701s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/meta/Space3DViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers/meta
+[3.701s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/LogViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.701s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/ImageViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.702s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/viewers/ImuViewer.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/viewers
+[3.702s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/rosbag.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.702s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/index.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.703s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/uPlot.iife.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.703s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/jquery.transit.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.703s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/draggabilly.pkgd.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.703s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/litegl.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.704s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/transports
+[3.704s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports/Rosbag2Transport.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/transports
+[3.704s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports/RosBridgeTransport.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/transports
+[3.705s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports/WebSocketV1Transport.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/transports
+[3.705s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports/DeviceSensorTransport.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/transports
+[3.705s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/transports/RosbagTransport.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js/transports
+[3.705s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/material.min.js.map -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.705s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/gl-matrix.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.706s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/import-helper.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.706s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/leaflet-src.esm.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.706s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/leaflet-src.esm.js.map -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.707s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/js/jquery-3.1.0.min.js -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/js
+[3.708s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.708s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/index.css -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.708s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/material-icons.css -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.709s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css/images
+[3.709s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images/layers-2x.png -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css/images
+[3.710s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images/marker-icon.png -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css/images
+[3.710s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images/marker-icon-2x.png -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css/images
+[3.710s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images/marker-shadow.png -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css/images
+[3.710s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/images/layers.png -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css/images
+[3.711s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/material.blue_grey-indigo.min.css -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.711s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/material.light_green-lime.min.css -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.711s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/material.indigo-blue.min.css -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.712s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/leaflet.css -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.712s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/uPlot.min.css -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.712s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/css/leaflet.easy-button.css -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/css
+[3.712s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.713s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-700.ttf -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.713s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-700.ttf -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.714s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-300.svg -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.714s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/MaterialIcons-Regular.woff2 -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.714s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/MaterialIcons-Regular.svg -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.714s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-300.ttf -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.715s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/MaterialIcons-Regular.eot -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.715s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/MaterialIcons-Regular.ijmap -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.716s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-700.eot -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.716s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-300.eot -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.716s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-700.svg -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.717s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-300.woff2 -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.717s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-300.woff2 -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.717s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-700.woff -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.717s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-700.woff2 -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.718s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/MaterialIcons-Regular.ttf -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.718s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-300.ttf -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.718s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-700.svg -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.719s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-700.eot -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.719s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-300.eot -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.719s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-700.woff -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.719s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-300.svg -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.720s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/jetbrains-mono-v6-latin-300.woff -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.720s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-300.woff -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.720s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/titillium-web-v10-latin-700.woff2 -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.721s] copying /home/wheeltec/wheeltec_ros2/build/rosboard/build/lib/rosboard/html/fonts/MaterialIcons-Regular.woff -> /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/html/fonts
+[3.724s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers/dmesg_subscriber.py to dmesg_subscriber.cpython-310.pyc
+[3.725s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers/system_stats_subscriber.py to system_stats_subscriber.cpython-310.pyc
+[3.726s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers/__init__.py to __init__.cpython-310.pyc
+[3.727s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers/processes_subscriber.py to processes_subscriber.cpython-310.pyc
+[3.728s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/subscribers/dummy_subscriber.py to dummy_subscriber.cpython-310.pyc
+[3.728s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/serialization.py to serialization.cpython-310.pyc
+[3.730s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/message_serialization.py to message_serialization.cpython-310.pyc
+[3.731s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/rospy2/__init__.py to __init__.cpython-310.pyc
+[3.738s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/rospy2/constants.py to constants.cpython-310.pyc
+[3.739s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/handlers.py to handlers.cpython-310.pyc
+[3.741s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/__init__.py to __init__.cpython-310.pyc
+[3.741s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/cv_bridge.py to cv_bridge.cpython-310.pyc
+[3.744s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/compression.py to compression.cpython-310.pyc
+[3.748s] byte-compiling /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard/rosboard.py to rosboard.cpython-310.pyc
+[3.751s] running install_data
+[3.751s] copying package.xml -> /home/wheeltec/wheeltec_ros2/install/rosboard/share/rosboard
+[3.752s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/share/ament_index
+[3.752s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/share/ament_index/resource_index
+[3.752s] creating /home/wheeltec/wheeltec_ros2/install/rosboard/share/ament_index/resource_index/packages
+[3.752s] copying resource/rosboard -> /home/wheeltec/wheeltec_ros2/install/rosboard/share/ament_index/resource_index/packages
+[3.753s] running install_egg_info
+[3.758s] Copying ../../build/rosboard/rosboard.egg-info to /home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages/rosboard-1.3.1-py3.10.egg-info
+[3.760s] running install_scripts
+[3.829s] Installing rosboard_node script to /home/wheeltec/wheeltec_ros2/install/rosboard/lib/rosboard
+[3.831s] writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/rosboard/install.log'
+[3.903s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/rosboard' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/rosboard/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/rosboard/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rosboard build --build-base /home/wheeltec/wheeltec_ros2/build/rosboard/build install --record /home/wheeltec/wheeltec_ros2/build/rosboard/install.log --single-version-externally-managed install_data

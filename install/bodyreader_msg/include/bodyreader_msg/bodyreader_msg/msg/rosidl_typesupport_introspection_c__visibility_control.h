@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/bodyreader_msg/rosidl_typesupport_introspection_c/bodyreader_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h

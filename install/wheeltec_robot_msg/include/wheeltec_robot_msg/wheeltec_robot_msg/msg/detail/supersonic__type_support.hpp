@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/wheeltec_robot_msg/rosidl_generator_cpp/wheeltec_robot_msg/msg/detail/supersonic__type_support.hpp

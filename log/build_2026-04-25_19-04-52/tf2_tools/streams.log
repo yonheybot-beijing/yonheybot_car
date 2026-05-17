@@ -1,0 +1,36 @@
+[3.014s] Invoking command in '/home/wheeltec/wheeltec_ros2/build/tf2_tools': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/tf2_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/wheeltec/wheeltec_ros2/build/tf2_tools/build
+[4.612s] running develop
+[4.878s] Removing /home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages/tf2-tools.egg-link (link to .)
+[4.986s] Invoked command in '/home/wheeltec/wheeltec_ros2/build/tf2_tools' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/tf2_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/wheeltec/wheeltec_ros2/build/tf2_tools/build
+[4.990s] Invoking command in '/home/wheeltec/wheeltec_ros2/src/depend/tf2_tools': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/tf2_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/tf2_tools build --build-base /home/wheeltec/wheeltec_ros2/build/tf2_tools/build install --record /home/wheeltec/wheeltec_ros2/build/tf2_tools/install.log --single-version-externally-managed install_data --force
+[6.082s] running egg_info
+[6.083s] writing ../../../build/tf2_tools/tf2_tools.egg-info/PKG-INFO
+[6.084s] writing dependency_links to ../../../build/tf2_tools/tf2_tools.egg-info/dependency_links.txt
+[6.084s] writing entry points to ../../../build/tf2_tools/tf2_tools.egg-info/entry_points.txt
+[6.084s] writing requirements to ../../../build/tf2_tools/tf2_tools.egg-info/requires.txt
+[6.085s] writing top-level names to ../../../build/tf2_tools/tf2_tools.egg-info/top_level.txt
+[6.098s] reading manifest file '../../../build/tf2_tools/tf2_tools.egg-info/SOURCES.txt'
+[6.100s] writing manifest file '../../../build/tf2_tools/tf2_tools.egg-info/SOURCES.txt'
+[6.100s] running build
+[6.100s] running build_py
+[6.100s] creating /home/wheeltec/wheeltec_ros2/build/tf2_tools/build
+[6.100s] creating /home/wheeltec/wheeltec_ros2/build/tf2_tools/build/lib
+[6.100s] creating /home/wheeltec/wheeltec_ros2/build/tf2_tools/build/lib/tf2_tools
+[6.101s] copying tf2_tools/view_frames.py -> /home/wheeltec/wheeltec_ros2/build/tf2_tools/build/lib/tf2_tools
+[6.101s] copying tf2_tools/__init__.py -> /home/wheeltec/wheeltec_ros2/build/tf2_tools/build/lib/tf2_tools
+[6.102s] running install
+[6.102s] running install_lib
+[6.104s] creating /home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages/tf2_tools
+[6.104s] copying /home/wheeltec/wheeltec_ros2/build/tf2_tools/build/lib/tf2_tools/view_frames.py -> /home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages/tf2_tools
+[6.105s] copying /home/wheeltec/wheeltec_ros2/build/tf2_tools/build/lib/tf2_tools/__init__.py -> /home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages/tf2_tools
+[6.109s] byte-compiling /home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages/tf2_tools/view_frames.py to view_frames.cpython-310.pyc
+[6.111s] byte-compiling /home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages/tf2_tools/__init__.py to __init__.cpython-310.pyc
+[6.111s] running install_data
+[6.111s] copying resource/tf2_tools -> /home/wheeltec/wheeltec_ros2/install/tf2_tools/share/ament_index/resource_index/packages
+[6.112s] copying package.xml -> /home/wheeltec/wheeltec_ros2/install/tf2_tools/share/tf2_tools
+[6.113s] running install_egg_info
+[6.120s] Copying ../../../build/tf2_tools/tf2_tools.egg-info to /home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages/tf2_tools-0.17.1-py3.10.egg-info
+[6.122s] running install_scripts
+[6.200s] Installing view_frames script to /home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/tf2_tools
+[6.201s] writing list of installed files to '/home/wheeltec/wheeltec_ros2/build/tf2_tools/install.log'
+[6.290s] Invoked command in '/home/wheeltec/wheeltec_ros2/src/depend/tf2_tools' returned '0': PYTHONPATH=/home/wheeltec/wheeltec_ros2/build/tf2_tools/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/wheeltec/wheeltec_ros2/install/tf2_tools/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/tf2_tools build --build-base /home/wheeltec/wheeltec_ros2/build/tf2_tools/build install --record /home/wheeltec/wheeltec_ros2/build/tf2_tools/install.log --single-version-externally-managed install_data --force

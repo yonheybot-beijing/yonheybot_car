@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/hipnuc_imu/ament_cmake_environment_hooks/local_setup.bash

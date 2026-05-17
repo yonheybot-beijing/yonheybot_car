@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/bodyreader_msg/rosidl_cmake/rosidl_cmake_export_typesupport_targets-extras.cmake

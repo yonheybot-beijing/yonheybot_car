@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/bodyreader_msg/rosidl_generator_py/bodyreader_msg/msg/_bodylist_s.c

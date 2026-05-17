@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/src/navigation2-humble/nav2_costmap_2d/include/nav2_costmap_2d/costmap_topic_collision_checker.hpp

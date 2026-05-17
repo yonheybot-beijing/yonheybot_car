@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/build/ollama_ros_msgs/ament_cmake_core/ollama_ros_msgsConfig-version.cmake

@@ -1,0 +1,1 @@
+/home/wheeltec/wheeltec_ros2/src/wheeltec_robot_slam/wheeltec_cartographer/config/assets_writer_carto_3d.lua
